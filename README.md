@@ -19,15 +19,13 @@ Most problem sets need only Python 3. Run any one file directly, for example:
 
 ```bash
 python3 "Problem Set 0/indoor/indoor.py"
-```
-
-Solutions read their input from standard input and print the answer to
-standard output. The final project also needs the `requests` library:
-
-```bash
+# final project only (it also needs the requests library):
 pip install requests
 python3 project/project.py
 ```
+
+Solutions read their input from standard input and print the answer to
+standard output.
 
 The final project talks to the Jikan API over the network, so an internet
 connection is needed for its search and recommendation features.
